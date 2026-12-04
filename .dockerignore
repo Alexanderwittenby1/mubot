@@ -1,0 +1,11 @@
+.git
+**/node_modules
+**/dist
+**/.env
+**/.env.*
+!backend/.env.example
+Downloads
+data
+npm-debug.log*
+.DS_Store
+ytb_download/.vscode
